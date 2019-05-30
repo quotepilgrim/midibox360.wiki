@@ -2,11 +2,11 @@ During the development of midiBox360, all controllers that were available to me 
 
 If you plug the controller to your computer with an USB cable, it'll behave identically to an Xbox controller, so no changes are necessary. If connected via bluetooth, however, it'll behave diferently depending on which one of its four modes is used, so here are the changes required for each mode.
 
-**Switch**: midibox360 does not recognize the controller in this mode.
+* **Switch**: midibox360 does not recognize the controller in this mode.
 
-**Xinput**: is almost the same as using a USB cable, but not quite. You only need to change the value of `right_trigger` to `"axis_3"`, and `right_stick_y` to `axis_5`. This has the advantage of solving the issue of the right trigger not working properly on Windows.
+* **Xinput**: is almost the same as using a USB cable, but not quite. You only need to change the value of `right_trigger` to `"axis_3"`, and `right_stick_y` to `axis_5`. This has the advantage of solving the issue of the right trigger not working properly on Windows.
 
-**Dinput**: is my preferred method for this controller, as some programs fail to recognize the controler in Xinput mode. Here is the section of the configuration file with the necessary changes:
+* **Dinput**: is my preferred method for this controller, as some programs fail to recognize the controler in Xinput mode. Here is the section of the configuration file with the necessary changes:
 
 ```toml
 [controls]
@@ -36,7 +36,7 @@ right_stick_x = "axis_2"
 right_stick_y = "axis_3"
 ```
 
-**macOS**: despite of its name, this mode works fine on Windows. Here are the configuration values as they need to be for this mode:
+* **macOS**: despite of its name, this mode works fine on Windows. Here are the configuration values as they need to be for this mode:
 
 ```toml
 [controls]
@@ -66,5 +66,7 @@ right_stick_x = "axis_2"
 right_stick_y = "axis_3"
 ```
 (Alternatively, you may change `left_trigger` and `right_trigger` to `6` and `7` instead.)
+
+---
 
 If you wish to configure midiBox360 with other controllers, you can install the most recent version of Python and Pygame, and run the script at the end of [this page](https://www.pygame.org/docs/ref/joystick.html).
