@@ -4,7 +4,7 @@ If you plug the controller to your computer with an USB cable, it'll behave iden
 
 * **Switch**: midibox360 does not recognize the controller in this mode.
 
-* **Xinput**: is almost the same as using a USB cable, but not quite. You only need to change the value of `right_trigger` to `"axis_3"`, and `right_stick_y` to `axis_5`. This has the advantage of solving the issue of the right trigger not working properly on Windows.
+* **Xinput**: is almost the same as using a USB cable, but not quite. You only need to change the value of `right_trigger` to `"axis_3"`, and `right_stick_y` to `"axis_5"`. This has the advantage of solving the issue of the right trigger not working properly on Windows.
 
 * **Dinput**: is my preferred method for this controller, as some programs fail to recognize the controler in Xinput mode. Here is the section of the configuration file with the necessary changes:
 
