@@ -1,6 +1,6 @@
 During the development of midiBox360, all controllers that were available to me were Xbox 360 ones, so the default configuration file I wrote for the program will naturally work out of the box for those. Different controllers may need some changes to the configuration, so here are some configs for the 8bitDo's SN30 Pro, which is the one controller I have that is not an Xbox controller.
 
-If you plug the controller to your computer with an USB cable, it'll behave identically to an Xbox controller, so no changes are necessary. If connected via bluetooth, however, it'll behave diferently depending on which one of its four modes is used, so here are the changes required for each mode.
+If you plug the controller to your computer with an USB cable, it'll behave identically to an Xbox controller, so no changes are necessary. If connected via bluetooth, however, it'll behave diferently depending on which one of its four modes is used, so here are the changes required for each mode:
 
 * **Switch**: midibox360 does not recognize the controller in this mode.
 
