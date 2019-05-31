@@ -12,4 +12,4 @@ midiBox360 doesn't recognize the SN30 Pro if it's connected using its Switch mod
 **GameSir G4s**:
   * [Android mode](https://gist.github.com/quotepilgrim/5b2a40050e6ea277e9a0037253837f8b) (You can put the controller in this mode by turning it on by holding Home&nbsp;+&nbsp;A)
 
-The configuration above should work for any GameSir controller and just about any generic bluetooth controller designed to work with Android devices.
+Though it has only been tested with the device mentioned, the configuration above should work for any GameSir controller and just about any generic bluetooth controller designed to work with Android devices.
