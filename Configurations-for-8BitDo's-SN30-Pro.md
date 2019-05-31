@@ -10,7 +10,7 @@ If you plug the controller to your computer with an USB cable, it'll behave iden
 
 ```toml
 [controls]
-# Controller mapping. Buttons are numbers from 0 to 9;
+# Controller mapping. Buttons are numbers from 0 to 31;
 # Axes are values from "axis_0" up to "axis_5" (with quotes).
 a_button = 1
 b_button = 0
@@ -40,7 +40,7 @@ right_stick_y = "axis_3"
 
 ```toml
 [controls]
-# Controller mapping. Buttons are numbers from 0 to 9;
+# Controller mapping. Buttons are numbers from 0 to 31;
 # Axes are values from "axis_0" up to "axis_5" (with quotes).
 a_button = 1
 b_button = 2
