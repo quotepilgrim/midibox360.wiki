@@ -1,4 +1,4 @@
-Here are some configuration files I've written for controllers that won't work with the default ones. You can copy all the contents of one of them and replace the contents of your configuration file (whose location is mentioned in the README), or just the `[controls]` section and replace that.
+Here are some configuration files I've written for controllers that won't work with the default one. You can copy all the contents of one of them and replace the contents of your configuration file (whose location is mentioned in the README), or just the `[controls]` section and replace that.
 
 Note that these are all for Windows, despite what their names may suggest. I am unable to test midiBox360 in macOS.
 
