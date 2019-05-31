@@ -1,12 +1,12 @@
-During the development of midiBox360, all controllers that were available to me were Xbox 360 ones, so the default configuration file I wrote for the program will naturally work out of the box for those. Different controllers may need some changes to the configuration, so here are some configs for the 8bitDo's SN30 Pro, which is the one controller I have that is not an Xbox controller.
+The biggest reason for this is because all controllers that I had access to when I started developing the program were Xbox 360 ones. Controllers other than Xbox 360 ones are likely to need some changes to midibox360's configuration in order to work properly, and while I can't offer the proper configuration for most of them, I did get an SN30 Pro by 8BitDo, and since it's a really popular controller, I though I should offer some configurations for it.
 
-If you plug the controller to your computer with an USB cable, it'll behave identically to an Xbox controller, so no changes are necessary. If connected via bluetooth, however, it'll behave diferently depending on which one of its four modes is used, so here are the changes required for each mode:
+If you plug the controller to your computer with an USB cable, it'll behave identically to an Xbox controller, so no changes are necessary. If connected via bluetooth, there are four different modes it can use which are fairly different from each other. Here are the changes required for each mode:
 
-* **Switch**: midibox360 does not recognize the controller in this mode.
+* **Switch**: midiBox360 does not recognize the controller in this mode. Of course, there aren't many reasons one would want to use that mode on a PC rather than a Switch.
 
 * **Xinput**: is almost the same as using a USB cable, but not quite. You only need to change the value of `right_trigger` to `"axis_3"`, and `right_stick_y` to `"axis_5"`. This has the advantage of solving the issue of the right trigger not working properly on Windows.
 
-* **Dinput**: is my preferred method for this controller, as some programs fail to recognize the controler in Xinput mode. Here is the section of the configuration file with the necessary changes:
+* **Dinput**: this one is my preferred mode for this controller, as some programs fail to recognize it in Xinput mode. Here is the section of the configuration file with the necessary changes:
 
 ```toml
 [controls]
@@ -36,7 +36,7 @@ right_stick_x = "axis_2"
 right_stick_y = "axis_3"
 ```
 
-* **macOS**: despite of its name, this mode works fine on Windows. Here are the configuration values as they need to be for this mode:
+* **macOS**: despite of its name, this mode works fine on Windows (interestingly, Steam recognizes it as a DualShock 4, which you may or may not want). Here are the configuration values as they need to be for this mode:
 
 ```toml
 [controls]
@@ -66,7 +66,3 @@ right_stick_x = "axis_2"
 right_stick_y = "axis_3"
 ```
 (Alternatively, you may change `left_trigger` and `right_trigger` to `6` and `7` instead.)
-
----
-
-If you wish to configure midiBox360 with other controllers, you can install the most recent version of Python and Pygame, and run the script at the end of [this page](https://www.pygame.org/docs/ref/joystick.html).
